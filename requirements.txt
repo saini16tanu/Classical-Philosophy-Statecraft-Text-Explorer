@@ -1,0 +1,5 @@
+pypdf
+chromadb
+langchain-text-splitters
+google-genai
+python-dotenv
